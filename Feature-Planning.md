@@ -1,4 +1,4 @@
-### Homepage:
+### Homepage
 * User profile information
     * Name
     * Age
@@ -9,7 +9,7 @@
 * Overview of current day nutrition
 * Overview of current day fitness
 
-### Habits Page:
+### Habits Page
 * Current day habits
     * Daily/weekly/monthly items
     * Different categories
@@ -18,7 +18,7 @@
 * Calendar overview
 * Progress report and stats for each habit
 
-### Nutrition Page:
+### Nutrition Page
 * Daily calorie goal/limit
 * Daily macro goal/limit
     * Carbs, Protein, Fat
@@ -29,7 +29,7 @@
 * Calendar overview
 * Suggested meal plans
 
-### Fitness Page:
+### Fitness Page
 * Create workout plan
 * Log workout
 * Suggested workout plans
