@@ -13,7 +13,7 @@
 * Current day habits
     * Daily/weekly/monthly items
     * Different categories
-* Current day taasks/reminders
+* Current day tasks/reminders
     * Single-time items
 * Calendar overview
 * Progress report and stats for each habit
